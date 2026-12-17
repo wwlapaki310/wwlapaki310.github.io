@@ -6,6 +6,21 @@
   { "hatenaOverride": true, "blogUrl": "https://akisatooo.hatenablog.com/entry/2026/08/17/232731", "type": "portfolio" },
 
   {
+    "id": "otfsg-tac-2026",
+    "type": "slide",
+    "date": "2026-11-05",
+    "title": "個人のOSS活動から、世界のコミュニティに飛び込む - 渡航支援制度（TAC）を利用して登壇した、Community Over Code Glasgow 2026 体験記 -",
+    "desc": "OTFSG Tokyo番外編で登壇。ASFの渡航支援制度（TAC）を利用してCommunity Over Code Glasgow 2026に参加・登壇した体験について発表。",
+    "image": "/images/otfsg-tac-2026.jpg",
+    "icon": "🎤",
+    "links": [
+      { "label": "Slide", "url": "https://speakerdeck.com/aki310ooooo/otfsg-tac-slides" },
+      { "label": "Web", "url": "https://wwlapaki310.github.io/gsoc2026-nuttx-wireguard/docs/blog/otfsg-tac-slides.html" },
+      { "label": "ブログ", "url": "https://akisatooo.hatenablog.com/entry/2026/11/03/172913" },
+      { "label": "詳細", "url": "https://otfsg-tokyo.connpass.com/event/410438/" }
+    ]
+  },
+  {
     "id": "coc-glasgow-2026",
     "type": "slide",
     "date": "2026-10-13",
