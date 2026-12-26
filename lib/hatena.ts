@@ -46,7 +46,13 @@ export async function fetchHatenaPosts(): Promise<Post[]> {
 
       // description HTML から最初の画像URLを抽出
       const imgMatch = rawHtml.match(/<img[^>]+src="(https?:[^"]+)"/)
+      // src 属性内の HTML エンティティ（&amp; など）をデコード
       const image = imgMatch?.[1]
+        .replace(/&quot;/g, '"')
+        .replace(/&#39;/g, "'")
+        .replace(/&lt;/g, '<')
+        .replace(/&gt;/g, '>')
+        .replace(/&amp;/g, '&')
 
       // strip HTML tags from description
       const desc = rawHtml
